@@ -1,7 +1,7 @@
 # MonteCarlo
 
 1. MonteCarlo.py
- - sin함수를 점한 후 그 sin함수를 적분.
+ - sin함수를 점한 후 그 sin함수를 적분
  - 코드에서 직접 함수 변경 가능
 
 2. MonteCarlo_input.py
